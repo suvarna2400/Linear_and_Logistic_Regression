@@ -1,2 +1,3 @@
-# FirstMLProj
-First ML project with linear regression algo with Canada_Per_Capita_Income dataset
+# Training with Linear_Regression
+
+2 datasets Canada_Per_Capita_Income and hiring dataset was trained using Linear Regression algo
